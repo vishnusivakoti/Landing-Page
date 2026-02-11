@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>ind1ape</title>
+ <link rel="icon" type="image/png" href="./ASSETS/logo.png" />
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="container">
+
+  <!-- Top bar -->
+    <header class="appbar">
+      <div class="row">
+        <!-- Left: Logo & Title -->
+        <img src="./ASSETS/logo.png" class="logo">
+        <div class="brand">
+          <div class="name">
+            <span class="logo-navy">ind1a</span><span class="logo-orange">pe</span>
+          </div>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+
+        <!-- Right: Navigation -->
+        <nav class="nav">
+          <ul class="nav-list">
+            <!-- Dropdowns (same as yours) -->
+            <li class="dropdown">
+              <a href="#">Recharge & Bills ▾</a>
+              <ul class="dropdown-menu">
+                <li><a href="#svc-grid">Mobile Recharge</a></li>
+                <li><a href="#svc-grid">Electricity</a></li>
+                <li><a href="#svc-grid">DTH</a></li>
+                <li><a href="#svc-grid">Broadband</a></li>
+                <li><a href="#svc-grid">Credit Card</a></li>
+              </ul>
+            </li>
+
+            <li class="dropdown">
+              <a href="#">Payments & Services ▾</a>
+              <ul class="dropdown-menu">
+                <!-- <li><a href="#">AEPS (Cash Withdrawal, Balance Check)</a></li> -->
+                <li><a href="#">BBPS (Bill Payments)</a></li>
+                <!-- <li><a href="#">Credit Card to BAnk Transaction</a></li> -->
+              </ul>
+            </li>
+
+            <li class="dropdown">
+              <a href="#">Company ▾</a>
+              <ul class="dropdown-menu">
+                <li><a href="#about">About</a></li>
+                <li><a href="#partner-section">Patner With Us</a></li>
+              </ul>
+            </li>
+
+            <!-- Sign in button -->
+            <li>
+              <a href="https://admin.ind1ape.com">
+                <button class="btn-signin">
+                  <span class="avatar">👤</span>
+                  <span class="text">Sign In</span>
+                </button>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+
+
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="glow left"></div>
+    <div class="glow right"></div>
+
+    <div class="card" role="region" aria-label="Balance card and quick actions">
+      <div class="top">
+        <div class="left">
+          <!-- <div class="pill">AEPS & BBPS Enabled</div> -->
+          <div class="pill">BBPS Enabled</div>
+          <div class="greeting">Hi, Smart Saver 👋</div>
+          <div class="subtext">Recharge, pay bills, and much more — all in one place.</div>
+
+          <div class="p1-row">
+            <div>
+              <div style="font-size:18px;font-weight:700;color:black">Grow with ind1ape</div>
+              <div class="p1">Partner with us and reach <span>millions of users.</span></div>
+            </div>
+            <button class="add-money">Patner With Us</button>
+          </div>
+
+          <div class="quick-grid">
+            <div class="qa">
+                <div class="icon">
+                <img src="assets/recharge1.png" alt="Send Money" />
+                </div>
+                <div>
+                <div class="label">Bills</div>
+                <div class="small">Recharge and Pay Bills</div> 
+                </div>
+            </div>
+            <div class="qa">
+                <div class="icon">
+                <img src="https://cdn-icons-png.flaticon.com/128/3039/3039591.png" alt="Send Money" />
+                </div>
+                <div>
+                <div class="label">Send Money</div>
+                <div class="small">UPI & Bank</div>
+                </div>
+            </div>
+
+            <div class="qa">
+                <div class="icon">
+                <img src="https://cdn-icons-png.flaticon.com/128/1936/1936112.png" alt="Wallet" />
+                </div>
+                <div>
+                <div class="label">Wallet</div>
+                <div class="small">Top up</div>
+                </div>
+            </div>
+
+            <div class="qa">
+                <div class="icon">
+                <img src="https://cdn-icons-png.flaticon.com/128/5566/5566864.png" alt="Passbook" />
+                </div>
+                <div>
+                <div class="label">Passbook</div>
+                <div class="small">History</div>
+                </div>
+            </div>
+            </div>
+        </div>
+
+        <!-- Right panel -->
+        <div style="margin-left:18px;flex-direction: column;">
+        <div class="right-panel">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+            <!-- <strong style="color:var(--navy)">AEPS & BBPS</strong> -->
+            <!-- <strong style="color:var(--navy)">BBPS</strong> -->
+            <span style="color:var(--orange);font-weight:800">Services</span>
+            </div>
+
+            <!-- AEPS -->
+            <!-- <div style="margin-bottom:14px">
+            <h4 style="margin:0 0 6px;font-size:14px;color:var(--navy)">AEPS</h4>
+            <p style="margin:0 0 10px;font-size:12px;color:#5a6d7a">
+                Withdraw, deposit, or check balance using Aadhaar authentication.
+            </p>
+            <center><a class="pay-btn" href="#svc-grid" style="width:50%">Start AEPS Service</a></center>
+            </div> -->
+
+            <!-- Divider -->
+            <hr style="border:0;border-top:1px solid var(--navy-100);margin:12px 0">
+
+            <!-- BBPS -->
+            <div>
+            <h4 style="margin:0 0 6px;font-size:14px;color:var(--navy)">BBPS</h4>
+            <p style="margin:0 0 10px;font-size:12px;color:#5a6d7a">
+                Pay utility, telecom, DTH, and other bills quickly via Bharat BillPay.
+            </p>
+            <center><a class="pay-btn1" href="#svc-grid" style="width:50%">Pay Bills Now</a></center>
+            </div>
+        </div>
+      </div>
+      </div>
+    </div>
+
+    <!-- small spacing -->
+    <div class="space"></div>
+    
+    <!-- Promo Cards -->
+    <section class="promo-cards section">
+    <div class="promo-grid">
+        <!-- Card 1 -->
+        <div class="promo">
+        <div class="bg-gradient"></div>
+        <div class="stars">
+            <span class="star">★</span>
+            <span class="star">★</span>
+        </div>
+        <div class="promo-content">
+            <div class="promo-text">
+            <h3>Fast & Secure Payments</h3>
+            <p>Pay anyone instantly with 100% secure UPI powered by SpbS.</p>
+            <button class="promo-btn">Get Started →</button>
+            </div>
+            <div class="promo-img">
+            <img src="./ASSETS/Promo1.png" alt="Mobile mockup" />
+            </div>
+        </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="promo">
+        <div class="bg-gradient"></div>
+        <div class="stars">
+            <span class="star">★</span>
+            <span class="star">★</span>
+        </div>
+        <div class="promo-content">
+            <div class="promo-text">
+            <h3>Track Your Expenses</h3>
+            <p>Download monthly statements in Excel/PDF and stay in control.</p>
+            <button class="promo-btn">Download Now →</button>
+            </div>
+            <div class="promo-img">
+            <img src="./ASSETS/Promo2.png" alt="Mobile mockup" />
+            </div>
+        </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="promo">
+        <div class="bg-gradient"></div>
+        <div class="stars">
+            <span class="star">★</span>
+            <span class="star">★</span>
+        </div>
+        <div class="promo-content">
+            <div class="promo-text">
+            <h3>One Wallet, Many Uses</h3>
+            <p>Recharge, pay bills, shop online — all with your SpbS wallet.</p>
+            <button class="promo-btn">Try It Today →</button>
+            </div>
+            <div class="promo-img">
+            <img src="./ASSETS/Promo3.png" alt="Mobile mockup" />
+            </div>
+        </div>
+        </div>
+
+    </div>
+    <div class="promo-dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+    </section>
+
+
+    <section class="section1" id="svc-grid">
+      <div class="hdr">
+        <h3 style="margin:10px;color:var(--navy);font-size:25px">Recharge & Pay Bills</h3>
+        <!-- <a href="Login.html" style="color:var(--navy);font-weight:700;text-decoration:none">View all →</a> -->
+      </div>
+
+      <div class="svc-grid" aria-hidden="false">
+            <div class="svc">
+                <div class="ico"><img src="ASSETS/recharge.png" alt="Mobile Recharge"></div>
+                <div class="label">Mobile Recharge</div>
+                <div class="meta">Quick</div>
+            </div>
+            <div class="svc">
+                <div class="ico"><img src="ASSETS/Electric pay.png" alt="Electricity"></div>
+                <div class="label">Electricity</div>
+                <div class="meta">Bills</div>
+            </div>
+            <div class="svc">
+                <div class="ico"><img src="ASSETS/DTH.png" alt="DTH"></div>
+                <div class="label">DTH</div>
+                <div class="meta">Recharge</div>
+            </div>
+            <div class="svc">
+                <div class="ico"><img src="ASSETS/credit pay.png" alt="Credit Card"></div>
+                <div class="label">Credit Card</div>
+                <div class="meta">Pay</div>
+            </div>
+            <div class="svc">
+                <div class="ico"><img src="ASSETS/BroadBand.png" alt="Broadband"></div>
+                <div class="label">Broadband</div>
+                <div class="meta">Monthly</div>
+            </div>
+            <div class="svc">
+                <div class="ico"><img src="ASSETS/insurance.png" alt="Insurance"></div>
+                <div class="label">Insurance</div>
+                <div class="meta">Safe</div>
+            </div>
+            <div class="svc">
+                <div class="ico"><img src="ASSETS/offers.png" alt="Offers"></div>
+                <div class="label">Offers</div>
+                <div class="meta">Deals</div>
+            </div>
+            <div class="svc">
+                <div class="ico"><img src="ASSETS/stores.png" alt="Stores"></div>
+                <div class="label">Stores</div>
+                <div class="meta">Nearby</div>
+            </div>
+        </div>
+
+    <!-- Banner under services -->
+    <div class="banner">
+    <div class="banner-content">
+        <img src="https://cdn-icons-png.flaticon.com/128/16361/16361972.png" class="banner-icon">
+        <div class="banner-text">
+        <h4>Smart Payments, Easy Life ✨</h4>
+        <p>Recharge your mobile, pay electricity bills, or shop online — all in one secure place. Experience faster, safer, and smarter payments with SpbS.</p>
+        <button class="banner-btn">Start Your Recharge →</button>
+        </div>
+    </div>
+    </div>
+
+    </section>
+    
+    <!--cards Banner-->
+      <section class="sub-banner">
+        <div class="sub-banner-left">
+          <!-- <h1>AEPS &amp; BBPS — Fast, Secure &amp; Easy Payments</h1> -->
+          <h1>BBPS — Fast, Secure &amp; Easy Payments</h1>
+          <!-- <p>
+            Offer doorstep banking and bill payments with instant settlements. 
+            AEPS (Aadhaar Enabled Payment System) for cash-in/out &amp; BBPS for bill collections.
+          </p> -->
+          <p>
+            Offer doorstep banking and bill payments with instant settlements. BBPS for bill collections.
+          </p>
+          <div class="sub-btn-row">
+            <a href="#about" class="btn btn--aeps">Know More</a>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <!-- Autoplay video (replace link with your own) -->
+          <video autoplay muted loop playsinline>
+            <source src="/ASSETS/aeps&beps.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </section>
+
+      <!-- <section class="sub-banner">
+        <div class="sub-banner-left">
+          <h1>Transfer Money from Credit Card to Bank</h1>
+          <p>
+            Seamlessly transfer funds from your credit card to your bank account in just a few clicks. Enjoy secure transactions with instant settlement and transparent charges.</p>
+          <div class="sub-btn-row">
+            <a href="#about" class="btn btn--aeps">Explore Now</a>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <img style="width:100%; height: 220px;" src="ASSETS/credit card to bank.png" alt="credit to bank">
+          </video>
+        </div>
+      </section> 
+
+    <!-- Offers -->
+    <section class="section">
+      <div class="hdr">
+        <h3 style="margin:0;color:var(--navy);font-size:16px">Trending Offers</h3>
+        <div></div>
+      </div>
+
+      <div class="offers">
+        <div class="offer">
+          <div style="display:flex;align-items:center;gap:8px"><div style="width:36px;height:36px;border-radius:8px;background:var(--orange);display:grid;place-items:center;color:#fff;font-weight:800">R</div>
+            <div>
+              <h4>₹50 cashback on first mobile recharge</h4>
+              <p>Use code FIRST50 on ₹199+</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="offer">
+          <div style="display:flex;align-items:center;gap:8px"><div style="width:36px;height:36px;border-radius:8px;background:var(--navy);display:grid;place-items:center;color:#fff;font-weight:800">E</div>
+            <div>
+              <h4>Get 10% off on electricity bill</h4>
+              <p>Valid for new users • Up to ₹100</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="offer">
+          <div style="display:flex;align-items:center;gap:8px"><div style="width:36px;height:36px;border-radius:8px;background:linear-gradient(180deg,var(--orange),#d66f00);display:grid;place-items:center;color:#fff;font-weight:800">B</div>
+            <div>
+              <h4>Earn rewards on every BBPS payment</h4>
+              <p>Scratch cards up to ₹1,000</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--About-->
+    <section class="about" id="about">
+      <div class="about-flow">
+        <div class="about-content">
+        <h1>About Our Platform</h1>
+          <p>
+          We provide a seamless and secure digital payment ecosystem designed for both 
+          individual users and agents. From the moment of registration, users experience a guided 
+          journey that ensures compliance, security, and convenience. Users or agents can quickly 
+          get started through our mobile app or web portal.<span class="about_parahidden"> Once registered, a wallet is instantly created and securely linked to the user’s bank account, 
+          enabling smooth transactions and fund management. This wallet serves as the central hub for 
+          financial activities, providing flexibility and control to the user.
+          Wallet-to-bank or direct bank settlements are processed securely and in real-time, with 
+          accurate commission tracking that ensures transparency for both users and agents.</span> 
+          </p>
+          <center><a class="aboutbtn" href="#partner-section">Patner With Us</a></center>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Partner With Us Section -->
+    <section class="partner-section" id="partner-section">
+      <div class="partner-header">
+        <h2>Partner With Us</h2>
+        <p>Grow your business by offering digital financial services like BBPS, and Transfer money from credit card to bank.  
+          Join hands with OneIndia Pay and earn commissions on every transaction.</p>
+      </div>
+
+      <!-- ================= PARTNER BBPS PREMIUM ================= -->
+<section class="partner-section" id="partner-section">
+
+  <div class="partner-services-wrapper">
+
+  <div class="partner-services">
+
+    <!-- Card -->
+    <div class="service-card">
+      <div class="icon-wrap">⚡</div>
+      <h3>Electricity Bills</h3>
+      <p>Collect electricity bill payments from all major boards.</p>
+      <span class="badge">High Volume</span>
+    </div>
+
+    <div class="service-card">
+      <div class="icon-wrap">📡</div>
+      <h3>DTH Recharge</h3>
+      <p>Recharge Tata Play, Airtel, Dish TV and more.</p>
+      <span class="badge">Fast Settlement</span>
+    </div>
+
+    <div class="service-card">
+      <div class="icon-wrap">🌐</div>
+      <h3>Broadband & Landline</h3>
+      <p>Accept telecom & broadband bill payments.</p>
+      <span class="badge">All Operators</span>
+    </div>
+
+    <div class="service-card">
+      <div class="icon-wrap">💧</div>
+      <h3>Water Bills</h3>
+      <p>Municipal water bill collection services.</p>
+      <span class="badge">Utility Service</span>
+    </div>
+
+    <div class="service-card">
+      <div class="icon-wrap">🚗</div>
+      <h3>FASTag Recharge</h3>
+      <p>Recharge FASTag wallets instantly.</p>
+      <span class="badge">Instant Update</span>
+    </div>
+
+    <div class="service-card">
+      <div class="icon-wrap">🔥</div>
+      <h3>Gas Bill Payments</h3>
+      <p>Pipeline & LPG gas bill payments.</p>
+      <span class="badge">Secure Network</span>
+    </div>
+
+  </div>
+
+</div>
+
+  <!-- CTA -->
+  <div class="partner-cta">
+    <button id="openForm" class="btn btn--partner">
+      Become a BBPS Partner
+    </button>
+  </div>
+
+</section>
+
+
+    <!-- Modal Form -->
+    <div id="partnerFormModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Become a Partner</h2>
+        <form id="partnerForm">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" required>
+
+          <label for="business">Business Type</label>
+          <input type="text" id="business" name="business">
+
+          <button type="submit" class="btn btn--submit">Submit</button>
+        </form>
+      </div>
+    </div>
+
+  </section>
+  <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-left">© ind1a</span><span class="logo-orange">pe</div>
+    <div class="footer-right">
+      <!-- <span class="follow-text">Follow Us</span>
+      <a href="#" class="social"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" class="social"><i class="fab fa-x-twitter"></i></a>
+      <a href="#" class="social"><i class="fab fa-youtube"></i></a>
+      <a href="#" class="social"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#" class="social"><i class="fab fa-instagram"></i></a> -->
+    </div>
+  </div>
+</footer>
+
+<!-- Font Awesome (for social icons) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</div>
+
+<script src="script.js"></script> 
+</body>
+</html>
